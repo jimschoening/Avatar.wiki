@@ -1,0 +1,1 @@
+The Avatar development environment will be posted here in July 2015.  It will consist of an Android emulator (running on a Windows platform), an RDF triple store, an API (beginner set of SPARQL queries), and a Person Ontology to define the data elements. 
