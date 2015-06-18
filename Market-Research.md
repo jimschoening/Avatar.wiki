@@ -4,5 +4,5 @@ Organizations:
 * [Personal Data Ecosystem Consortium](http://pde.cc/) 
 * [Higgins Personal Data Service (PDS)]( http://www.eclipse.org/higgins/)
 * [Personal Cloud article](http://www.computerweekly.com/news/1280097124/Personal-cloud-will-replace-traditional-operating-systems-says-analyst)
-
+* [Social Web -- W3C Specification](http://www.w3.org/2005/Incubator/socialweb/wiki/FinalReport#Decentralised_Social_Networking_Projects)
 
