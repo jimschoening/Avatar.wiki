@@ -7,4 +7,5 @@ Organizations:
 * [Social Web -- W3C Specification](http://www.w3.org/2005/Incubator/socialweb/wiki/FinalReport#Decentralised_Social_Networking_Projects)
 * [Vendor Relationship Management (VRM)](http://cyber.law.harvard.edu/projectvrm/Main_Page#VRM_Terminology)
 * [Locker Project](https://github.com/LockerProject/Locker/wiki)
+* [Personal Information Manager](https://en.wikipedia.org/wiki/Personal_information_manager)
 
