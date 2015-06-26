@@ -1,6 +1,6 @@
 This section reviews similar products and technologies so we don't reinvent any wheels.
 * [Personal.com](personal.com) Gives user control of own data.
-* [Locker Project](https://github.com/LockerProject/Locker/wiki) Evolved in Personal.com, then shut down.
+* [Locker Project](https://github.com/LockerProject/Locker/wiki) Evolved into Personal.com, then shut down.
 * [Personal Data Ecosystem Consortium](http://pde.cc/) 
 * [Higgins Personal Data Service (PDS)]( http://www.eclipse.org/higgins/)
 * [Personal Cloud article](http://www.computerweekly.com/news/1280097124/Personal-cloud-will-replace-traditional-operating-systems-says-analyst)
