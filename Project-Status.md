@@ -1,1 +1,1 @@
-This project was first posted on June 11, 2015 and is open for crowd sourcing. Until the development environment gets posted in July, participants are welcome to add content to the wiki and work on the Market Survey. 
+This project was first posted on June 11, 2015 and is open for crowd sourcing. Until the development environment gets posted in July, participants are welcome to add content to the wiki and work on the Market Research. 
