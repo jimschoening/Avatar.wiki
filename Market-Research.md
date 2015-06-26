@@ -7,4 +7,10 @@ This section reviews similar products and technologies so we don't reinvent any 
 * [Social Web -- W3C Specification](http://www.w3.org/2005/Incubator/socialweb/wiki/FinalReport#Decentralised_Social_Networking_Projects) Good overview of need for person-centric social networks. 
 * [Vendor Relationship Management (VRM)](http://cyber.law.harvard.edu/projectvrm/Main_Page#VRM_Terminology) Helps users find vendors. 
 * [Personal Information Manager](https://en.wikipedia.org/wiki/Personal_information_manager)
+* Microsoft Windows CardSpace
+* Facebook
+* Mint
+* MyDex
+*
+
 
