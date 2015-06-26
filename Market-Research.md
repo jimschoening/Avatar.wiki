@@ -11,6 +11,5 @@ This section reviews similar products and technologies so we don't reinvent any 
 * Facebook
 * Mint
 * MyDex
-*
 
 
