@@ -1,1 +1,1 @@
-Welcome to the Avatar wiki!  This is a crowd source initiative to build a suite of applications to enable individuals to manage their own data, build their own knowledge bases, and train-up an intelligence agent. 
+Welcome to the Avatar wiki!  This is a crowd source initiative to build a suite of applications to enable individuals to manage their own data, build their own knowledge bases, and train-up an intelligent agent. 
